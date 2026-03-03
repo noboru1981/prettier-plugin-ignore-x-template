@@ -1,0 +1,26 @@
+{
+  "name": "prettier-plugin-ignore-x-template",
+  "version": "0.1.0",
+  "description": "Format HTML inside <script type=\"text/x-template\"> blocks",
+  "main": "./src/index.mjs",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "prettier",
+    "prettier-plugin",
+    "html",
+    "x-template"
+  ],
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  },
+  "peerDependencies": {
+    "prettier": "^3.0.0"
+  },
+  "license": "MIT"
+}
